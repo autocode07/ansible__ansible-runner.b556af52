@@ -1,0 +1,24 @@
+# Mac OS X
+*.DS_Store
+
+# Editors
+*.sw[poj]
+*~
+
+/demo/artifacts
+/docs/_build
+/.tox
+/dist
+/build
+/rpm-build
+/deb-build
+/*.egg-info
+*.py[c,o]
+.pytest_cache
+.coverage
+*,cover
+/test/integration/artifacts
+
+# ansible-runner
+artifacts/
+new_logfile

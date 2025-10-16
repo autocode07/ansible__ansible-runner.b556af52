@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.python.org/simple"
+verify_ssl = false
+name = "pypi"
+
+[dev-packages]
+more-itertools = "==5.0.0"
+pytest = "*"
+"flake8" = "*"
+funcsigs = "*"
+mock = "*"
+pathlib2 = "*"
+scandir = "*"
+
+[packages]
+psutil = "*"
+pexpect = "==4.6"
+python-daemon = "*"
+pyyaml = "*"
+six = "*"
